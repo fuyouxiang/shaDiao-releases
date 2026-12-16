@@ -1,21 +1,48 @@
-# 沙碉大作战　|　四海长守
+# 沙碉大作战　｜　四海长守
 
-**[下载 3.1.0 免安装版](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/tags/v3.1.0/shadiao.zip)**　·　macOS Apple 芯片 / Intel 和 Windows x64 共用一个 ZIP。
+## [⬇ 下载游戏 ZIP · 3.1.1 · 22.4 MB](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/tags/v3.1.1/shadiao.zip)
 
-若直接下载较慢，可用[备用下载](https://codeload.github.com/fuyouxiang/shaDiao-releases/zip/refs/tags/v3.1.0)。解压外层归档后再解压其中的 shadiao.zip。请使用上面的链接，仓库首页的 Code → Download ZIP 只含版本清单。
+**下载后完整解压，双击「开始游戏.html」。** macOS（Apple 芯片、Intel）和 Windows x64 共用一个包。无需登录、安装或联网游玩。
 
-## 第一次游玩
+[分享最新版直链](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/heads/download/shadiao.zip)　·　[备用下载](https://codeload.github.com/fuyouxiang/shaDiao-releases/zip/refs/tags/v3.1.1)（解压两次）
 
-完整解压 shadiao.zip，双击「开始游戏.html」。需要支持 WebGL 2 的浏览器。游戏离线运行。建议在首页选择 saves 目录，首次授权后目录存档会自动轮换五份备份。
+请点上方的游戏链接。首页绿色 Code 菜单里的 Download ZIP 只含发行说明和版本信息。
 
-## 更新
+## 第一次守滩
 
-保存并关闭游戏。Mac 双击「更新游戏-macOS」，Windows 双击「更新游戏-Windows.exe」。更新会核验发行签名和下载包，保留原来的路径、saves 目录和个人文件。完成后从原来的 HTML 进入，以首页版本号为准。
+选一片海滩，堆起沙塔和城墙，招募玩具兵，挡住从右侧登陆的海怪。四片海滩各有一条独立战役，换滩后再回来，原来的防线还在。
 
-更新器未经过 Apple 公证或 Windows 商业证书签名。若系统阻止，可直接下载新版并在新游戏里选回原 saves。只使用浏览器存档时务必在旧游戏中先导出 JSON。具体步骤见包内指南。
+使用支持 WebGL 2 的浏览器。建议在游戏首页点「选择 saves 目录」，选中解压后的 `saves` 并允许读写。游戏会自动保存并轮换五份备份。只存到浏览器时，换目录或换电脑前请先导出 JSON。
 
-**shadiao.zip 的 SHA-256**
+## 双击在线升级
 
-`a7f8bb30a6441b5d7f4c169868b3bef9884aa7db4e9067963a16b559f40a01b1`
+保存并关闭游戏和图鉴，联网后在原文件夹里双击对应文件。
 
-本仓库仅用于游戏发行。游戏自有内容保留权利。第三方许可见压缩包内的 THIRD-PARTY.txt。
+| 电脑 | 双击这个文件 |
+| --- | --- |
+| Mac | **更新游戏-macOS** |
+| Windows x64 | **更新游戏-Windows.exe** |
+
+浏览器会显示下载进度、速度和安装结果。升级期间请保留更新程序窗口。看到「更新成功」或「已是最新版本」后，重新双击原来的「开始游戏.html」。**不用移动 saves。** 文件夹名称不变，版本以游戏首页为准。
+
+<details>
+<summary>更新失败、系统拦截或从 3.1.0 升级</summary>
+
+网络异常请稍后重试。若安装中断，请保留目录里的临时文件，再次运行更新程序恢复。进度页未打开时可直接看更新程序窗口。
+
+Mac 更新程序尚未经过 Apple 公证，Windows 程序未使用商业代码签名证书。若系统阻止运行，无需关闭安全防护。先在原游戏导出 JSON 备份，把完整包解压到新目录，再从新游戏选回原来的 saves 或导入 JSON。
+
+3.1.0 的更新程序仍能更新游戏。要启用图形进度页，关闭更新程序后从新版完整包复制对应系统的更新文件到原目录，替换同名文件一次即可。更多说明见包内「玩法与升级指南.txt」。
+
+</details>
+
+<details>
+<summary>核对 3.1.1 下载文件</summary>
+
+shadiao.zip 的 SHA-256
+
+`249bb3266b11c79f1aace49dc670c70cd8db9883a55555f83546a147806e7c32`
+
+</details>
+
+本仓库仅用于发行。游戏自有内容保留权利。第三方许可见包内 THIRD-PARTY.txt。
