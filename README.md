@@ -1,10 +1,20 @@
 # 沙碉大作战　｜　四海长守
 
-## [⬇ 下载游戏 ZIP · 3.1.1 · 22.4 MB](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/tags/v3.1.1/shadiao.zip)
+## [在 iPad Safari 打开游戏](https://fuyouxiang.github.io/shaDiao-releases/)
+
+首次联网打开，页面会自动下载游戏。可以直接玩，建议先添加到主屏幕。
+
+1. 点 Safari 的「共享」，必要时点「查看更多」，再选「添加到主屏幕」。
+2. 如果看到「作为网页 App 打开」，将它打开，再点「添加」。
+3. 从主屏幕图标联网启动，等左上角显示「可离线玩」。建议横屏，轻点放置、单指拖画，双指缩放、平移和旋转。
+
+进度保存在本机。Safari、主屏幕和电脑的存档可能分开。换入口、移除应用或清理数据前请导出 JSON，再到新入口导入。联网重开可检查更新，看到「新版已就绪」时可点开并选择「更新并重开」。
+
+## [⬇ 电脑免安装 ZIP · 3.2.0 · 22.4 MB](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/tags/v3.2.0/shadiao.zip)
 
 **下载后完整解压，双击「开始游戏.html」。** macOS（Apple 芯片、Intel）和 Windows x64 共用一个包。无需登录、安装或联网游玩。
 
-[分享最新版直链](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/heads/download/shadiao.zip)　·　[备用下载](https://codeload.github.com/fuyouxiang/shaDiao-releases/zip/refs/tags/v3.1.1)（解压两次）
+[分享最新版直链](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/heads/download/shadiao.zip)　·　[备用下载](https://codeload.github.com/fuyouxiang/shaDiao-releases/zip/refs/tags/v3.2.0)（解压两次）
 
 请点上方的游戏链接。首页绿色 Code 菜单里的 Download ZIP 只含发行说明和版本信息。
 
@@ -14,7 +24,7 @@
 
 使用支持 WebGL 2 的浏览器。建议在游戏首页点「选择 saves 目录」，选中解压后的 `saves` 并允许读写。游戏会自动保存并轮换五份备份。只存到浏览器时，换目录或换电脑前请先导出 JSON。
 
-## 双击在线升级
+## 电脑双击在线升级
 
 保存并关闭游戏和图鉴，联网后在原文件夹里双击对应文件。
 
@@ -37,11 +47,11 @@ Mac 更新程序尚未经过 Apple 公证，Windows 程序未使用商业代码�
 </details>
 
 <details>
-<summary>核对 3.1.1 下载文件</summary>
+<summary>核对 3.2.0 下载文件</summary>
 
 shadiao.zip 的 SHA-256
 
-`249bb3266b11c79f1aace49dc670c70cd8db9883a55555f83546a147806e7c32`
+`ffd6f1f8abae4fe1acbbea56be7ad6aa5e557f42e104ea3094d4a94e79992ce6`
 
 </details>
 
