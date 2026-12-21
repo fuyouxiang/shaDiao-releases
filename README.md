@@ -10,11 +10,11 @@
 
 进度保存在本机。Safari、主屏幕和电脑的存档可能分开。换入口、移除应用或清理数据前请导出 JSON，再到新入口导入。联网重开可检查更新，看到「新版已就绪」时可点开并选择「更新并重开」。
 
-## [⬇ 电脑免安装 ZIP · 3.3.1 · 22.4 MB](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/tags/v3.3.1/shadiao.zip)
+## [⬇ 电脑免安装 ZIP · 3.3.2 · 22.5 MB](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/tags/v3.3.2/shadiao.zip)
 
 **下载后完整解压，双击「开始游戏.html」。** macOS（Apple 芯片、Intel）和 Windows x64 共用一个包。无需登录、安装或联网游玩。
 
-[分享最新版直链](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/heads/download/shadiao.zip)　·　[备用下载](https://codeload.github.com/fuyouxiang/shaDiao-releases/zip/refs/tags/v3.3.1)（解压两次）
+[分享最新版直链](https://github.com/fuyouxiang/shaDiao-releases/raw/refs/heads/download/shadiao.zip)　·　[备用下载](https://codeload.github.com/fuyouxiang/shaDiao-releases/zip/refs/tags/v3.3.2)（解压两次）
 
 请点上方的游戏链接。首页绿色 Code 菜单里的 Download ZIP 只含发行说明和版本信息。
 
@@ -22,7 +22,9 @@
 
 选一片海滩，堆起沙塔和城墙，招募玩具兵，挡住从右侧登陆的海怪。四片海滩各有一条独立战役，换滩后再回来，原来的防线还在。
 
-3.3.1 支持 iPhone 和 iPad。点选士兵或工事即可预览占地，重型单位和大型堡垒可转向。菜单里可以切换三首配乐、设置画质、保存或拍照。默认自动调节画质。
+每片战役海滩新增六处占地的岩石和植物。休整时点选一处，核对报价和余额，确认清理后整组永久开放，立即保存，无法撤销。单格和双格植物分别需 20 和 35 金币，岩石分别需 30 和 50 金币。与旧阵地冲突的新地块自动免费开放。
+
+手机、平板和电脑横屏时都用左侧单列布防栏，可手动收起。竖屏时用底栏。点选士兵或工事即可预览占地，重型单位和大型堡垒可转向。菜单里可以切换三首配乐、设置画质、保存或拍照。默认自动调节画质。
 
 每片海滩主线改为 666 波。旧版前 90 波保持原进度，其后按已守波数折算，保留战场、收藏、解锁和通关后的加赛进度。升级前建议导出 JSON 备份，新存档请用新版打开。
 
@@ -51,11 +53,11 @@ Mac 更新程序尚未经过 Apple 公证，Windows 程序未使用商业代码�
 </details>
 
 <details>
-<summary>核对 3.3.1 下载文件</summary>
+<summary>核对 3.3.2 下载文件</summary>
 
 shadiao.zip 的 SHA-256
 
-`6983c7edbece040f97e1c402a698080311bd7887930ef7d094373a26b5e6ed13`
+`3f5549d12d66769da7dc302282c8af6b45b3918342bcf5d19990eeacfe02d077`
 
 </details>
 
